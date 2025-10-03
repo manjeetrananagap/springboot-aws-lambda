@@ -1,4 +1,4 @@
-package com.javatechie.aws.lambda.respository;
+package com.javatechie.aws.lambda.repository;
 
 import com.javatechie.aws.lambda.domain.Order;
 import org.springframework.stereotype.Repository;
